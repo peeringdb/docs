@@ -1,6 +1,8 @@
 # HOWTO: Report a Security Issue to PeeringDB
 
-PeeringDB works hard to keep its systems and data as secure as possible. If you are a security researcher and have discovered a security vulnerability in one of our services, we appreciate your help in disclosing it to us in a responsible manner.
+PeeringDB works hard to keep its systems and data as secure as possible. We proactively perform a security review of our own code and third-party dependencies before each release. 
+
+If you are a security researcher and have discovered a security vulnerability in one of our services, we appreciate your help in disclosing it to us in a responsible manner.
 
 Our responsible disclosure policy is not an invitation to actively hack and potentially disrupt our system and services. We reserve the right to sue researchers for penetrating or attempting to penetrate our systems.
 
